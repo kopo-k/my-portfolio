@@ -241,9 +241,6 @@
   display: block;
   color: var(--ink);
 }
-.sketch #home .pi-ring img {
-  display: none !important;
-}
 .sketch #home .pi-ring {
   background: var(--paper) !important;
 }
