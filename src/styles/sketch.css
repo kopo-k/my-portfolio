@@ -25,14 +25,17 @@
 .sketch body {
   background-color: var(--paper) !important;
   color: var(--ink) !important;
-  font-family: "Klee One", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 .sketch.dark body {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-.sketch :is(h1, h2, h3, h4) {
-  font-family: "Yomogi", "Klee One", cursive;
+/* 見出しとロゴは手書き。Zen Kurenaido は太さが1種類なので、太字にすると無理に太らせてにじむ → 400 に固定 */
+.sketch :is(h1, h2, h3, h4),
+.sketch header a[href="#home"] {
+  font-family: "Zen Kurenaido", "Zen Maru Gothic", sans-serif;
+  font-weight: 400 !important;
   letter-spacing: 0.02em;
 }
 
@@ -294,7 +297,7 @@
   border: 2px solid var(--pencil) !important;
   border-radius: 14px 6px 16px 7px / 7px 15px 6px 14px !important;
   box-shadow: 2px 3px 0 var(--pencil) !important;
-  font-family: "Klee One", system-ui, sans-serif;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
 }
 .sketch #contact a > .group:hover {
   transform: translate(-1px, -2px) rotate(-0.4deg) !important;
@@ -313,7 +316,7 @@
   color: var(--accent) !important;
 }
 .sketch #contact :is(p, label) {
-  font-family: "Klee One", system-ui, sans-serif;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
 }
 /* アイコンは丸い枠いっぱいに描く（黄色い丸の背景が枠の内側を満たす） */
 .sketch #home .pi-ring .sketch-avatar {

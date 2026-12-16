@@ -42,12 +42,12 @@
   --sk-fx-shade: #384238;              /* 黒板の影 */
 }
 
-/* 文字は本文と同じ手描きフォントに。見出し用の Yomogi は使わない（小さい字がつぶれる） */
+/* 文字は本文と同じフォントに。見出し用の手書きフォントは使わない（小さい字が読みにくい） */
 sakuga-button,
 sakuga-input,
 sakuga-toast {
-  font-family: "Klee One", "Hiragino Maru Gothic ProN", system-ui, sans-serif !important;
-  font-weight: 600;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif !important;
+  font-weight: 500;
 }
 
 /* 入力欄は置き場所の幅いっぱいに */
@@ -65,7 +65,7 @@ sakuga-input.sk-wide {
    --------------------------------------------------------------- */
 .sketch sakuga-button.card-btn::part(button) {
   padding: 8px 14px;
-  font: 500 0.875rem/1.4 "Klee One", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+  font: 500 0.875rem/1.4 "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
   letter-spacing: normal;
   background: transparent;
   color: var(--ink);
@@ -92,7 +92,7 @@ sakuga-input.sk-wide {
 /* Hero の2つも同じやり方。元の丸い大きめのボタンに戻す。 */
 .sketch sakuga-button.hero-btn::part(button) {
   padding: 8px 24px;
-  font: 600 1rem/1.5 "Klee One", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+  font: 500 1rem/1.5 "Zen Maru Gothic", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
   letter-spacing: normal;
   background: transparent;
   color: var(--ink);
